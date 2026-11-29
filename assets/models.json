@@ -1,0 +1,138 @@
+{
+  "author": "Kay Lousberg / KayKit",
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "name": "floor_tile_large.glb",
+      "sha": "953468a2f75ae10a673f7f064ccea4b088628f53",
+      "size": 28100,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_large.gltf.glb"
+    },
+    {
+      "name": "floor_tile_large_rocks.glb",
+      "sha": "5c1379a202cb5caf95eee3b114d44036fd68481b",
+      "size": 38384,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_large_rocks.gltf.glb"
+    },
+    {
+      "name": "wall.glb",
+      "sha": "5bb502fe4392ee9813760794b583acbfa71814a3",
+      "size": 53132,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall.gltf.glb"
+    },
+    {
+      "name": "wall_doorway.glb",
+      "sha": "bce214e25088ec62599bde0c18569b2d26a22e7a",
+      "size": 100596,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway.glb"
+    },
+    {
+      "name": "pillar_decorated.glb",
+      "sha": "7eda56c427e1824bca02b03f1eca93696302a1aa",
+      "size": 62460,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/pillar_decorated.gltf.glb"
+    },
+    {
+      "name": "torch_lit.glb",
+      "sha": "7976a030114d40da7e46ca719f35d973d9d9f55c",
+      "size": 31244,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/torch_lit.gltf.glb"
+    },
+    {
+      "name": "banner_patternA_red.glb",
+      "sha": "e7185427cdfadf0c560b162bd5147acba99d8174",
+      "size": 25164,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternA_red.gltf.glb"
+    },
+    {
+      "name": "barrel_large.glb",
+      "sha": "7a88d9bcca79d21b2033a1681b71577fe06e8717",
+      "size": 44292,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb"
+    },
+    {
+      "name": "crates_stacked.glb",
+      "sha": "7f273be5ebd143b58135ecc1d061d22a633cad92",
+      "size": 103704,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/crates_stacked.gltf.glb"
+    },
+    {
+      "name": "rubble_large.glb",
+      "sha": "4ddb08100ba5203d1ef7427c54d0ceb3868f170c",
+      "size": 60196,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/rubble_large.gltf.glb"
+    },
+    {
+      "name": "chest_gold.glb",
+      "sha": "8dd05d691d4954009c94b9bb052e56db5c4f3432",
+      "size": 140140,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/chest_gold.glb"
+    },
+    {
+      "name": "coin_stack_large.glb",
+      "sha": "a806b1238fbd21299a8f2a1a06eab6486dbcaad2",
+      "size": 101076,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/coin_stack_large.gltf.glb"
+    },
+    {
+      "name": "stairs_wide.glb",
+      "sha": "71189ad7b883e8a9a218280c79d843b887dd68b8",
+      "size": 43372,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wide.gltf.glb"
+    },
+    {
+      "name": "sword_shield_gold.glb",
+      "sha": "7d67e13d2a5a25f5a037b8852c760f2b6496b25c",
+      "size": 47768,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/sword_shield_gold.gltf.glb"
+    },
+    {
+      "name": "bottle_A_green.glb",
+      "sha": "7c65aca05a0e82a64c70c62b51c7053b209ad9f3",
+      "size": 26460,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/b0ca9bd96a8072ab36a3a5464f00ed1e06a16d07/addons/kaykit_dungeon_remastered/Assets/gltf/bottle_A_green.gltf.glb"
+    },
+    {
+      "name": "Knight.glb",
+      "sha": "717b56ca2b5ff5392679774725201ba03a3eefab",
+      "size": 3659532,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Knight.glb"
+    },
+    {
+      "name": "Mage.glb",
+      "sha": "c89f19f6e707f6e07e4632a08876bd6d0172b082",
+      "size": 3589240,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Mage.glb"
+    },
+    {
+      "name": "Rogue_Hooded.glb",
+      "sha": "5d2b1403240d5f9ffff12e02c007572038eca2a8",
+      "size": 3597652,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Rogue_Hooded.glb"
+    },
+    {
+      "name": "Skeleton_Minion.glb",
+      "sha": "3b7e7ee4f1c8dd6dd99ddad27824ef1dc52ff12d",
+      "size": 4814296,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/15b62b9bad122f72926c10fb14d622c73819fa54/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Minion.glb"
+    },
+    {
+      "name": "Skeleton_Mage.glb",
+      "sha": "5f85aea26b4f33b88080d6eb57d25d1ae5d84d14",
+      "size": 4761048,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/15b62b9bad122f72926c10fb14d622c73819fa54/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Mage.glb"
+    },
+    {
+      "name": "Skeleton_Warrior.glb",
+      "sha": "769e85c9e4cee8d1bd0952ddb3e9d26293144581",
+      "size": 4863620,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/15b62b9bad122f72926c10fb14d622c73819fa54/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Warrior.glb"
+    },
+    {
+      "name": "Skeleton_Rogue.glb",
+      "sha": "182403932e4d4e00aa4182f2ac882ac27326dd19",
+      "size": 4827024,
+      "url": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/15b62b9bad122f72926c10fb14d622c73819fa54/addons/kaykit_character_pack_skeletons/Characters/gltf/Skeleton_Rogue.glb"
+    }
+  ]
+}
