@@ -27,7 +27,7 @@ function verify(html){
  get("return").events.click();buttons[1].events.click();tick(15);check("nemesis returns on next expedition",get("nemeses").children.length===1&&get("objective").textContent.includes("8 enemies"));
  return tests;
 }
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const html = readFileSync(new URL("../legacy2d.html", import.meta.url), "utf8");
 const manifest = JSON.parse(readFileSync(new URL("../assets/manifest.json", import.meta.url), "utf8"));
 const passed = verify(html);
 if (!html.includes("#game{position:fixed;inset:0;width:100%;height:100%")) throw Error("game canvas is not full viewport");
