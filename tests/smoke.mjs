@@ -20,11 +20,19 @@ function verify(html){
  new Function("document","window","localStorage","requestAnimationFrame","HTMLButtonElement","Math",js)(document,window,localStorage,raf,El,math);
  let t=0;function tick(n){for(let i=0;i<n;i++){t+=1000/60;next(t)}}
  check("camp renders",get("overlay").hidden===false);buttons[0].events.click();check("class choice starts combat",get("overlay").hidden===true&&get("hp").textContent==="100 / 100");
+ events.keydown({key:"Escape",target:null,preventDefault:noop});check("escape opens pause overlay",get("overlay").hidden===false&&get("resume").hidden===false);
+ events.keydown({key:"Escape",target:null,preventDefault:noop});check("escape resumes expedition",get("overlay").hidden===true);
  tick(15);get("game").events.pointermove({clientX:480,clientY:96});get("game").events.pointerdown({clientX:480,clientY:96,button:0,pointerId:1});events.keydown({key:"q",target:null,preventDefault:noop});tick(90);events.keyup({key:"q"});get("game").events.pointerup();check("cast consumes mana",get("mana").textContent!=="100 / 100");tick(60*90);
  check("idle character eventually dies",get("overlay").hidden===false);const saved=JSON.parse(store["soulchain-world-v1"]);check("death persists to storage",saved.deaths===1&&saved.nemeses.length===1);
  get("return").events.click();buttons[1].events.click();tick(15);check("nemesis returns on next expedition",get("nemeses").children.length===1&&get("objective").textContent.includes("8 enemies"));
  return tests;
 }
-const passed = verify(readFileSync(new URL("../index.html", import.meta.url), "utf8"));
+const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const manifest = JSON.parse(readFileSync(new URL("../assets/manifest.json", import.meta.url), "utf8"));
+const passed = verify(html);
+if (!html.includes("#game{position:fixed;inset:0;width:100%;height:100%")) throw Error("game canvas is not full viewport");
+passed.push("game canvas occupies entire viewport");
+if (manifest.files.length !== 104 || manifest.files.some(f => !/^[a-f0-9]{40}$/.test(f.sha) || !html.includes(f.name))) throw Error("invalid pinned sprite manifest");
+passed.push("all 104 pinned sprite frames referenced by art loader");
 for (const name of passed) console.log("PASS", name);
 console.log(passed.length + " checks passed");
