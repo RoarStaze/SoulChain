@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import { createMap, walkable, moveBody, createRun, damage, collect, usePotion, descend, extractRun, tick } from '../src/simulation.mjs';
+import { worldRules as core } from '../src/world.mjs';
+let count=0;const check=(name,fn)=>{fn();count++;console.log('PASS',name)};
+const random=()=>0.5;
+check('all rooms and gate connected to entrance',()=>{for(let d=1;d<8;d++){const m=createMap(d);const reached=new Set(),q=[m.start];while(q.length){const p=q.pop(),k=p.x+','+p.z;if(reached.has(k)||!m.tiles.has(k))continue;reached.add(k);q.push({x:p.x+1,z:p.z},{x:p.x-1,z:p.z},{x:p.x,z:p.z+1},{x:p.x,z:p.z-1})}assert.equal(reached.size,m.tiles.size);assert(reached.has(m.gate.x+','+m.gate.z));}});
+check('collision stops player crossing stone wall',()=>{let m=createMap(1),b={x:m.start.x*4,z:m.start.z*4};for(let i=0;i<100;i++)moveBody(m,b,-.25,0,.35);assert(walkable(m,b.x,b.z,.35));assert(b.x>-10)});
+check('death records nemesis and both powers',()=>{const w=core.fresh(),r=createRun(w,'Fire',1,random);r.player.secondary='Storm';r.player.relic=8;damage(r,r.player,999,r.enemies[0]);assert.equal(r.state,'dead');assert.equal(w.nemeses[0].relic,8);assert.deepEqual(w.nemeses[0].powers,['Fire','Storm']);});
+check('nemesis respawns and drops recovered relics only once',()=>{const w=core.fresh(),a=createRun(w,'Frost',1,random);damage(a,a.player,999,a.enemies[0]);w.nemeses[0].relic=11;const r=createRun(w,'Storm',1,random),e=r.enemies.find(e=>e.marked);assert(e);damage(r,e,999,r.player);assert.equal(w.nemeses.length,0);assert(r.drops.some(d=>d.type==='relic'&&d.value>=11));const n=r.drops.length;damage(r,e,999,r.player);assert.equal(r.drops.length,n)});
+check('gate only unlocks when all enemies slain and player is near',()=>{const w=core.fresh(),r=createRun(w,'Fire',1,random);assert.equal(descend(r),null);for(const e of r.enemies)damage(r,e,999,r.player);assert.equal(descend(r),null);r.player.x=r.map.gate.x*4;r.player.z=r.map.gate.z*4;const next=descend(r);assert.equal(next.depth,2);assert.equal(next.player,r.player)});
+check('extraction banks once and only at clear gate',()=>{const w=core.fresh(),r=createRun(w,'Fire',1,random);r.player.relic=17;assert(!extractRun(r));for(const e of r.enemies)damage(r,e,999,r.player);r.player.x=r.map.gate.x*4;r.player.z=r.map.gate.z*4;assert(extractRun(r));assert(!extractRun(r));assert.equal(w.bank,17)});
+check('potions heal and cannot exceed maximum',()=>{const r=createRun(core.fresh(),'Frost',1,random);r.player.hp=70;assert(usePotion(r));assert.equal(r.player.hp,100);assert.equal(r.player.potions,1);assert(!usePotion(r));});
+check('weapon pickups upgrade and duplicate turns into relics',()=>{const r=createRun(core.fresh(),'Storm',1,random);collect(r,{type:'weapon',value:3});assert.equal(r.player.weapon,3);collect(r,{type:'weapon',value:2});assert.equal(r.player.relic,3)});
+check('fusion unlocks at seven kills',()=>{const r=createRun(core.fresh(),'Fire',2,random);for(const e of r.enemies.slice(0,7))damage(r,e,999,r.player);assert(r.player.canFuse);assert.equal(core.fuse('Fire','Storm'),'Plasma Cascade')});
+check('world saved state remains compatible',()=>{let w=core.fresh();w.bank=20;assert(core.upgrade(w));assert.equal(core.startHP(core.load(JSON.stringify(w))),110)});
+check('simulation tick does not advance paused or dead run',()=>{const r=createRun(core.fresh(),'Fire',1,random);r.state='paused';const x=r.player.x;tick(r,.1,{dx:1,dz:0,aimX:10,aimZ:0});assert.equal(r.player.x,x)});
+console.log(count+' simulation checks passed');
